@@ -185,7 +185,7 @@
   "settings_invalid_lang": "Invalid language",
   "settings_invalid_locale": "Invalid locale",
   "settings_invalid_mode": "Invalid character mode",
-  "settings_modal_tz_label": "IANA-formatted timezone name, e.g. Asia/Jakarta",
+  "settings_modal_tz_label": "IANA timezone name, e.g. Asia/Jakarta",
   "settings_modal_tz_title": "Timezone",
   "settings_ph_lang": "Language",
   "settings_ph_locale": "Locale for replies",
