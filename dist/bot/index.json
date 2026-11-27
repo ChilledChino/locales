@@ -10,7 +10,7 @@
         "en-GB",
         "en_GB"
       ],
-      "bytes": 279047,
+      "bytes": 279263,
       "code": "en-US",
       "coverage": 100.0,
       "dateTimeRecognizerCulture": "en-us",
@@ -25,9 +25,9 @@
         "maid": 376
       },
       "nativeName": "English",
-      "sha256": "77122b267bdc45f76cdceea3f51b9a13884346e8823b07702646932e17237da6",
-      "totalKeys": 3998,
-      "translatedKeys": 3998
+      "sha256": "238b9988a74390e8d6c00cb6cf64212aded4eafd596c9ed62f87a8c1d4a691bb",
+      "totalKeys": 4002,
+      "translatedKeys": 4002
     },
     {
       "aliases": [
@@ -35,7 +35,7 @@
         "ja",
         "ja_JP"
       ],
-      "bytes": 353516,
+      "bytes": 353772,
       "code": "ja-JP",
       "coverage": 100.0,
       "dateTimeRecognizerCulture": "ja-jp",
@@ -49,9 +49,9 @@
         "maid": 376
       },
       "nativeName": "日本語",
-      "sha256": "32c9fc6f209c43b33eb56b089d57335d6120bf592c1dc14242ff632bb1806e36",
-      "totalKeys": 3998,
-      "translatedKeys": 3998
+      "sha256": "42db5099c78254cfcc0068131f04d67a9ae4eae82d6f3f1461f1a55f165b3ccb",
+      "totalKeys": 4002,
+      "translatedKeys": 4002
     },
     {
       "aliases": [
@@ -73,7 +73,7 @@
       "modeKeys": {},
       "nativeName": "Bahasa Indonesia",
       "sha256": "e5c7cb5ff4b16e0f531032769bad986a4542755002b29551b18dc1065f7b396d",
-      "totalKeys": 3998,
+      "totalKeys": 4002,
       "translatedKeys": 20
     }
   ],
